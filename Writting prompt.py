@@ -82,14 +82,15 @@ prompt = [
 "What advice would you give to your younger self?",
 "What annoys you the most?",
 "What do you do with your gear when sleeping?",
-"What’s the first thing you buy for a new home?",
+"What's the first thing you buy for a new home?",
 "What is the first thing you do or setup when you are in a new place?",
 "What is the last thing you do before going to bed?",
 "What is the last present you gave somebody?",
 "What is the biggest lie your character has ever told?",
 "What one item do you save from a house fire?",
-"When was the last time you sang to someone? What was it you sang?"
-
+"When was the last time you sang to someone? What was it you sang?",
+"What did your home look like?",
+"where did you grow up? What city or town. What was important?"
 
 
 
